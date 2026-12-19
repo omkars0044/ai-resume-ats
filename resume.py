@@ -17,6 +17,8 @@ from pypdf import PdfReader
 st.set_page_config(page_title="AI Resume ATS System", page_icon="📄", layout="wide")
 
 load_dotenv()
+api_key = os.getenv("GROQ_API_KEY")
+model_name = os.getenv("GROQ_MODEL", "openai/gpt-oss-20b")
 
 
 # ==========================================
